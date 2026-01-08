@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.steenbakker.mobile_scanner",
+    "module": "mobile_scanner_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mobile_scanner_profile-1.0.aar",
+          "url": "mobile_scanner_profile-1.0.aar",
+          "size": 74489,
+          "sha512": "4c7ff00a6ab3da7b14d8742e3f094b7129dff4dc0b4fab4b02d2d4e7f4695d6a6f3d6fae48c59607059c3f69f36465c791113d162b96d62f32c97c6066848c66",
+          "sha256": "c1f3e7f2658e41cb3687085f642d11b02f9d6f3b9328179887107fa4397a1b54",
+          "sha1": "81ac54e489858a5222099b91eda14670c0e06e7c",
+          "md5": "5e97101580766c5a203cd1fc4ffd0b71"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"
+          }
+        },
+        {
+          "group": "com.google.mlkit",
+          "module": "barcode-scanning",
+          "version": {
+            "requires": "17.3.0"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mobile_scanner_profile-1.0.aar",
+          "url": "mobile_scanner_profile-1.0.aar",
+          "size": 74489,
+          "sha512": "4c7ff00a6ab3da7b14d8742e3f094b7129dff4dc0b4fab4b02d2d4e7f4695d6a6f3d6fae48c59607059c3f69f36465c791113d162b96d62f32c97c6066848c66",
+          "sha256": "c1f3e7f2658e41cb3687085f642d11b02f9d6f3b9328179887107fa4397a1b54",
+          "sha1": "81ac54e489858a5222099b91eda14670c0e06e7c",
+          "md5": "5e97101580766c5a203cd1fc4ffd0b71"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mobile_scanner_profile-1.0-sources.jar",
+          "url": "mobile_scanner_profile-1.0-sources.jar",
+          "size": 21208,
+          "sha512": "65c455a46c1b109f6f6515680b4f15313461e09089e6586971cbcd18cc8e8d11eb1c9e0757fe7254bd6dc64b1c00cfdf6064cbc403e3f0baa851632dcb84a6e3",
+          "sha256": "7e151993935facc761e0cb4f645e76e723ee2dd6f251cdfa2a97740fa58ec85f",
+          "sha1": "4f02d757aa6da6063d05443d38bbb60a504a0e71",
+          "md5": "669304cc18d1b6da20863ed4cc5a9a6c"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mobile_scanner_profile-1.0-javadoc.jar",
+          "url": "mobile_scanner_profile-1.0-javadoc.jar",
+          "size": 380594,
+          "sha512": "b28914a559901416a4701727473e4c7fca43725564263e934741ad2063d21f6083c16c3f331275017bbcc738e4d66a8d62c0c0c6a9483388d90a7ef03ed27361",
+          "sha256": "b49794c344be7346fb64d9bee8736d81006094a6ad3ddac48e949f433c69555a",
+          "sha1": "61703743f522ea0bd55be13c2f3ffa6997c2f427",
+          "md5": "510fc4d339bed8587c6b521a5231629d"
+        }
+      ]
+    }
+  ]
+}
