@@ -132,11 +132,11 @@
         {
           "name": "webview_flutter_android_profile-1.0-javadoc.jar",
           "url": "webview_flutter_android_profile-1.0-javadoc.jar",
-          "size": 737776,
-          "sha512": "cea22f2beda5e56be8206769fe13cc5d8de29702558df8cfe8ff2031654312297e0e8c29a3d3b54e998a3ba567a80eb6e57efec9391171b0a5db424c852eb4ac",
-          "sha256": "741258620be60fc5900b73e8653a9e95f18f69a9e212a70348606cd74304fb7a",
-          "sha1": "50492b02b524367575221285884aa5628d03b275",
-          "md5": "f33fab57f126dd18f54a3e5321d6cf4e"
+          "size": 737785,
+          "sha512": "00dab2a697ee1f54ba5a3f4a31dbc9f833de9f0957e44d695ccbb1fe0f543bd32d96717950f086a1fbca0d5b7367c6f4517b9622279e6b1a61e8af565c0b796e",
+          "sha256": "e282b2735b69469b3a700fa21df79ca62e5b18623415620d1f9920e14e034c44",
+          "sha1": "5565cf977c12572bee0e629184ddaacf91f424db",
+          "md5": "842f8205d85623368ff081198ecfdca7"
         }
       ]
     }

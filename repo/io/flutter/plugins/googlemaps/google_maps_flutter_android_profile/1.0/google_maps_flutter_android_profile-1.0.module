@@ -35,11 +35,11 @@
         {
           "name": "google_maps_flutter_android_profile-1.0.aar",
           "url": "google_maps_flutter_android_profile-1.0.aar",
-          "size": 259029,
-          "sha512": "8961d05975413ff8fdb5f7cf9c00cc3721fce8051085c470daab60d81265f08f8ff3d12b0a24e23c485b87ba9d28078e1f3f9b19bd26937bf7425c65dfdaf439",
-          "sha256": "b478345fa4a8385222bd4e1e64b4d4a7a539f76ed8d891a6eb21728fbf2ccebb",
-          "sha1": "f88bd0f1eaf6d1e6213ef783624ade923b816c0b",
-          "md5": "91e00cb004a828e12d1adab4eb9b7592"
+          "size": 283711,
+          "sha512": "3027a0334de29d9bae556837344dea72bd59a7cd6daf2bd526c4852b8b6f4fe263425134f0bcd4544321d4717334282346f4df0d78e6a5d49954914315b33fb9",
+          "sha256": "7dcf3cac234c37dc4b2d9f83b59c8b399664c53d1c608b198bc628036727276c",
+          "sha1": "c5f75b4b6eb40581a48f623aeb769beb14a59fa4",
+          "md5": "9ff0175e392293ffc0812fae9cac9f0c"
         }
       ]
     },
@@ -92,11 +92,11 @@
         {
           "name": "google_maps_flutter_android_profile-1.0.aar",
           "url": "google_maps_flutter_android_profile-1.0.aar",
-          "size": 259029,
-          "sha512": "8961d05975413ff8fdb5f7cf9c00cc3721fce8051085c470daab60d81265f08f8ff3d12b0a24e23c485b87ba9d28078e1f3f9b19bd26937bf7425c65dfdaf439",
-          "sha256": "b478345fa4a8385222bd4e1e64b4d4a7a539f76ed8d891a6eb21728fbf2ccebb",
-          "sha1": "f88bd0f1eaf6d1e6213ef783624ade923b816c0b",
-          "md5": "91e00cb004a828e12d1adab4eb9b7592"
+          "size": 283711,
+          "sha512": "3027a0334de29d9bae556837344dea72bd59a7cd6daf2bd526c4852b8b6f4fe263425134f0bcd4544321d4717334282346f4df0d78e6a5d49954914315b33fb9",
+          "sha256": "7dcf3cac234c37dc4b2d9f83b59c8b399664c53d1c608b198bc628036727276c",
+          "sha1": "c5f75b4b6eb40581a48f623aeb769beb14a59fa4",
+          "md5": "9ff0175e392293ffc0812fae9cac9f0c"
         }
       ]
     },
@@ -112,11 +112,11 @@
         {
           "name": "google_maps_flutter_android_profile-1.0-sources.jar",
           "url": "google_maps_flutter_android_profile-1.0-sources.jar",
-          "size": 86256,
-          "sha512": "fe1ae5acfa5973b629400926d8e3f13bfe68708f05ff4d7e762aeb1c5aa6121e67dca13e431d2fa85f2a1c62a662b6aea183d6da94072cd080aaa5e782f03b1d",
-          "sha256": "cbe4a46291cbca004e1097911c4d9c4d2374f118f04c81a5d8eff6155a03b6c4",
-          "sha1": "994ca674d0026613687ca370cbe67112d5b32787",
-          "md5": "f75c954d4bfd2c3e0da5a64daf4285fc"
+          "size": 100748,
+          "sha512": "ed776e057e11254194bed9030be6f41d959bca8165ade5554440aadc4ae710b51baad8f7113539f2e0816b6f5f98ece0226feb75ce0cb0d8628e70bec13604a9",
+          "sha256": "ce830b57d3f5d84193ca450e03339388595040671220071cd596833a208f678c",
+          "sha1": "ccbed2a30e9b68db26b1757cdcfa267ba010e7e8",
+          "md5": "24fdef965202aa7a49a7431a95c38a83"
         }
       ]
     },

@@ -146,11 +146,11 @@
         {
           "name": "mobile_scanner_profile-1.0-javadoc.jar",
           "url": "mobile_scanner_profile-1.0-javadoc.jar",
-          "size": 380594,
-          "sha512": "b28914a559901416a4701727473e4c7fca43725564263e934741ad2063d21f6083c16c3f331275017bbcc738e4d66a8d62c0c0c6a9483388d90a7ef03ed27361",
-          "sha256": "b49794c344be7346fb64d9bee8736d81006094a6ad3ddac48e949f433c69555a",
-          "sha1": "61703743f522ea0bd55be13c2f3ffa6997c2f427",
-          "md5": "510fc4d339bed8587c6b521a5231629d"
+          "size": 381517,
+          "sha512": "97d94e3c92457822c17d10f3e42170439adbc5f8003728f201015b98f217bccbd837b8b8532c7cf12128139ddd4788646833ac12b619e7107e4e3b452c5ee47c",
+          "sha256": "8dd68b054ce1afbcc243e73ae36e72c2d1fffac5285491d3281aa081d8627217",
+          "sha1": "b857aeae92a48b631c85d11b11a5335b343f1a6a",
+          "md5": "e617c137afe092a3446b0e08a8ad10da"
         }
       ]
     }
