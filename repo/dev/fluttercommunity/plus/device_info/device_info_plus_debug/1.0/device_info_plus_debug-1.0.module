@@ -35,11 +35,11 @@
         {
           "name": "device_info_plus_debug-1.0.aar",
           "url": "device_info_plus_debug-1.0.aar",
-          "size": 7747,
-          "sha512": "913b7191d173c00e4dc248b315af535706325eb6efd9b4c4be6f72875c67196104137c113fc425a729ae17729afd1d90bbdabe1562724ffb327103f17979e0ac",
-          "sha256": "2cbe84ba4700ebf6b1664d89adfcf804b575a6d767cf4d086ebc8ba8843408af",
-          "sha1": "408c3027a708a864b8f026f814bd0eae3d43e27f",
-          "md5": "55705b285bf33b0962e75a64ce6f37cc"
+          "size": 7889,
+          "sha512": "683e706aa5ef3a14d6bd8f2657a5b3ffcd5323df9ca0219177a4082e7a6386528cead97a38b10a521daaa0cb0f77c31285874229aad2b3b4692a50c63caca0bd",
+          "sha256": "3c28bf913a0767a81e8971119aec16df4b04805d508447172e70700c764c4780",
+          "sha1": "03d66c132eccb482d405daee66d2ec4e2afe47d0",
+          "md5": "ce78cd5d8af96574e9007edcbe44551a"
         }
       ]
     },
@@ -71,11 +71,11 @@
         {
           "name": "device_info_plus_debug-1.0.aar",
           "url": "device_info_plus_debug-1.0.aar",
-          "size": 7747,
-          "sha512": "913b7191d173c00e4dc248b315af535706325eb6efd9b4c4be6f72875c67196104137c113fc425a729ae17729afd1d90bbdabe1562724ffb327103f17979e0ac",
-          "sha256": "2cbe84ba4700ebf6b1664d89adfcf804b575a6d767cf4d086ebc8ba8843408af",
-          "sha1": "408c3027a708a864b8f026f814bd0eae3d43e27f",
-          "md5": "55705b285bf33b0962e75a64ce6f37cc"
+          "size": 7889,
+          "sha512": "683e706aa5ef3a14d6bd8f2657a5b3ffcd5323df9ca0219177a4082e7a6386528cead97a38b10a521daaa0cb0f77c31285874229aad2b3b4692a50c63caca0bd",
+          "sha256": "3c28bf913a0767a81e8971119aec16df4b04805d508447172e70700c764c4780",
+          "sha1": "03d66c132eccb482d405daee66d2ec4e2afe47d0",
+          "md5": "ce78cd5d8af96574e9007edcbe44551a"
         }
       ]
     },

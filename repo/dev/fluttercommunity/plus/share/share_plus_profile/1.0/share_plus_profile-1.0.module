@@ -35,11 +35,11 @@
         {
           "name": "share_plus_profile-1.0.aar",
           "url": "share_plus_profile-1.0.aar",
-          "size": 19314,
-          "sha512": "1f0a10312ea29d0de92203d24dda864b61fea341836a32993df0ff644dee274060de5436909f32ea2d2a1b32b5ea033e000001bbcf7c2b2851b7507f7630e2e8",
-          "sha256": "b5df242cb7570a2c5d51d075cbc79bfcce4d0aa6593f0b730b462ce5a6e082b0",
-          "sha1": "f15f7f8bd3b2ebad78c48bcbbfb0433b88bc8664",
-          "md5": "a3e76529b5a2e271511c4a6c2146c8e2"
+          "size": 21137,
+          "sha512": "86bdd8dad3565e82c62408354e571163f9bd99661f0e6a1ff008d75feaa6ff534e954737e7e68ab86e600b2a8a903b40928a5fe0156fc17814652bb4b71d61ba",
+          "sha256": "8c59b321910a0f17434428146af001c84915b9023eb0031aa765137c823ec403",
+          "sha1": "1be3cb5359398301b42539c0595cf50afaa2ec26",
+          "md5": "4b6fc48fcef2d351bf5f9387aaefc531"
         }
       ]
     },
@@ -85,11 +85,11 @@
         {
           "name": "share_plus_profile-1.0.aar",
           "url": "share_plus_profile-1.0.aar",
-          "size": 19314,
-          "sha512": "1f0a10312ea29d0de92203d24dda864b61fea341836a32993df0ff644dee274060de5436909f32ea2d2a1b32b5ea033e000001bbcf7c2b2851b7507f7630e2e8",
-          "sha256": "b5df242cb7570a2c5d51d075cbc79bfcce4d0aa6593f0b730b462ce5a6e082b0",
-          "sha1": "f15f7f8bd3b2ebad78c48bcbbfb0433b88bc8664",
-          "md5": "a3e76529b5a2e271511c4a6c2146c8e2"
+          "size": 21137,
+          "sha512": "86bdd8dad3565e82c62408354e571163f9bd99661f0e6a1ff008d75feaa6ff534e954737e7e68ab86e600b2a8a903b40928a5fe0156fc17814652bb4b71d61ba",
+          "sha256": "8c59b321910a0f17434428146af001c84915b9023eb0031aa765137c823ec403",
+          "sha1": "1be3cb5359398301b42539c0595cf50afaa2ec26",
+          "md5": "4b6fc48fcef2d351bf5f9387aaefc531"
         }
       ]
     },

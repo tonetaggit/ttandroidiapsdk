@@ -34,7 +34,7 @@
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.0"
+            "requires": "1.9.21"
           }
         }
       ],
@@ -42,11 +42,11 @@
         {
           "name": "mobile_scanner_profile-1.0.aar",
           "url": "mobile_scanner_profile-1.0.aar",
-          "size": 74489,
-          "sha512": "4c7ff00a6ab3da7b14d8742e3f094b7129dff4dc0b4fab4b02d2d4e7f4695d6a6f3d6fae48c59607059c3f69f36465c791113d162b96d62f32c97c6066848c66",
-          "sha256": "c1f3e7f2658e41cb3687085f642d11b02f9d6f3b9328179887107fa4397a1b54",
-          "sha1": "81ac54e489858a5222099b91eda14670c0e06e7c",
-          "md5": "5e97101580766c5a203cd1fc4ffd0b71"
+          "size": 89908,
+          "sha512": "e923021ebcc89600b358de355476ec641818546cabf9442b44409d06d63848fdc6fda20f311cbba24a880ca3bc90ad01eff9d1d39f3a4d62f5203277fcaa339b",
+          "sha256": "8a60ac3d26ec8e24f8c2aa982deb82c570c2df06779017233eaf12fbb055a8c2",
+          "sha1": "d75b87ff0313a36a3bf9c0572b6947f5079e9568",
+          "md5": "cfb7d693ccb3208ca406664cf7d6da7c"
         }
       ]
     },
@@ -98,7 +98,7 @@
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.0"
+            "requires": "1.9.21"
           }
         }
       ],
@@ -106,11 +106,11 @@
         {
           "name": "mobile_scanner_profile-1.0.aar",
           "url": "mobile_scanner_profile-1.0.aar",
-          "size": 74489,
-          "sha512": "4c7ff00a6ab3da7b14d8742e3f094b7129dff4dc0b4fab4b02d2d4e7f4695d6a6f3d6fae48c59607059c3f69f36465c791113d162b96d62f32c97c6066848c66",
-          "sha256": "c1f3e7f2658e41cb3687085f642d11b02f9d6f3b9328179887107fa4397a1b54",
-          "sha1": "81ac54e489858a5222099b91eda14670c0e06e7c",
-          "md5": "5e97101580766c5a203cd1fc4ffd0b71"
+          "size": 89908,
+          "sha512": "e923021ebcc89600b358de355476ec641818546cabf9442b44409d06d63848fdc6fda20f311cbba24a880ca3bc90ad01eff9d1d39f3a4d62f5203277fcaa339b",
+          "sha256": "8a60ac3d26ec8e24f8c2aa982deb82c570c2df06779017233eaf12fbb055a8c2",
+          "sha1": "d75b87ff0313a36a3bf9c0572b6947f5079e9568",
+          "md5": "cfb7d693ccb3208ca406664cf7d6da7c"
         }
       ]
     },

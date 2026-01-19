@@ -35,11 +35,11 @@
         {
           "name": "device_info_plus_profile-1.0.aar",
           "url": "device_info_plus_profile-1.0.aar",
-          "size": 7752,
-          "sha512": "cd25ccba24f30fc260060751225b4fbeeecd6946cb605571ddfdece7fac778066fe6d7ad1752876cf326d9b59fd9e35e35d5f3165a9b29e62e73b88db33907cd",
-          "sha256": "c5a98aee4872ae38219d1ef6e00c9775153b6c78f145edafbfc03b7755ca719d",
-          "sha1": "1fbd542eb1a56a0deed4d088dbc49c77f8ed5f96",
-          "md5": "0aaf194840c1db0b5100721f3d26e98c"
+          "size": 7890,
+          "sha512": "7597e4766c438f0f508fb61e75fc7b514bf6f90d84ac0aec80072cf7fb1f49f114eb72de8109de383079b79c21ddd5e088d22a734a74f965c7daac3bea05f3d0",
+          "sha256": "248e534f0c55506df01ceaa5be9e2678a122b891b7353f81385357f23a6544b8",
+          "sha1": "ce34b53f85f0c28e826c6ec2ed8bf4959da7d8d1",
+          "md5": "c6fe785d84528c0775c787ffa06c4291"
         }
       ]
     },
@@ -71,11 +71,11 @@
         {
           "name": "device_info_plus_profile-1.0.aar",
           "url": "device_info_plus_profile-1.0.aar",
-          "size": 7752,
-          "sha512": "cd25ccba24f30fc260060751225b4fbeeecd6946cb605571ddfdece7fac778066fe6d7ad1752876cf326d9b59fd9e35e35d5f3165a9b29e62e73b88db33907cd",
-          "sha256": "c5a98aee4872ae38219d1ef6e00c9775153b6c78f145edafbfc03b7755ca719d",
-          "sha1": "1fbd542eb1a56a0deed4d088dbc49c77f8ed5f96",
-          "md5": "0aaf194840c1db0b5100721f3d26e98c"
+          "size": 7890,
+          "sha512": "7597e4766c438f0f508fb61e75fc7b514bf6f90d84ac0aec80072cf7fb1f49f114eb72de8109de383079b79c21ddd5e088d22a734a74f965c7daac3bea05f3d0",
+          "sha256": "248e534f0c55506df01ceaa5be9e2678a122b891b7353f81385357f23a6544b8",
+          "sha1": "ce34b53f85f0c28e826c6ec2ed8bf4959da7d8d1",
+          "md5": "c6fe785d84528c0775c787ffa06c4291"
         }
       ]
     },

@@ -35,11 +35,11 @@
         {
           "name": "device_info_plus_release-1.0.aar",
           "url": "device_info_plus_release-1.0.aar",
-          "size": 7481,
-          "sha512": "a38370448e4874ee5fe251ec49dc190f5dee15c378e146cbd5e3cf4804dde116d10122cc6d98788389c0d2e9f038eed3e44303e136d33a82806c98b232cb98c4",
-          "sha256": "813f5e4e22cdb7bd9ff3d1c3fc5bdd78319cf0104119223756aef494c9e67b86",
-          "sha1": "282262ea8d8e14cc931f87cca70f129da4a6dd8a",
-          "md5": "8e265e1b4166370b6ea72c16f0bd73e3"
+          "size": 7614,
+          "sha512": "65c899458c66c5e1bc1686542b4e7f71f25c97b4de3157c548f9d88622192f34ae66cbd4432465c692b356bfd23e15128a30fa3c3f01efceb1df030edaf1d541",
+          "sha256": "9c4a51ba670c0616cfa478351df1d6f91dd387a81f5f5511054703b2efe77d3b",
+          "sha1": "f52f4dbc4a3cd49d2f6b9e5d7e41eb0062291589",
+          "md5": "bb89cef59567de66c13039823ee38e75"
         }
       ]
     },
@@ -71,11 +71,11 @@
         {
           "name": "device_info_plus_release-1.0.aar",
           "url": "device_info_plus_release-1.0.aar",
-          "size": 7481,
-          "sha512": "a38370448e4874ee5fe251ec49dc190f5dee15c378e146cbd5e3cf4804dde116d10122cc6d98788389c0d2e9f038eed3e44303e136d33a82806c98b232cb98c4",
-          "sha256": "813f5e4e22cdb7bd9ff3d1c3fc5bdd78319cf0104119223756aef494c9e67b86",
-          "sha1": "282262ea8d8e14cc931f87cca70f129da4a6dd8a",
-          "md5": "8e265e1b4166370b6ea72c16f0bd73e3"
+          "size": 7614,
+          "sha512": "65c899458c66c5e1bc1686542b4e7f71f25c97b4de3157c548f9d88622192f34ae66cbd4432465c692b356bfd23e15128a30fa3c3f01efceb1df030edaf1d541",
+          "sha256": "9c4a51ba670c0616cfa478351df1d6f91dd387a81f5f5511054703b2efe77d3b",
+          "sha1": "f52f4dbc4a3cd49d2f6b9e5d7e41eb0062291589",
+          "md5": "bb89cef59567de66c13039823ee38e75"
         }
       ]
     },

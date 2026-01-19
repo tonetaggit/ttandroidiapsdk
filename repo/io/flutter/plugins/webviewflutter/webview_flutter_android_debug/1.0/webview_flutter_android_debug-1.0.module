@@ -34,7 +34,7 @@
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.0"
+            "requires": "1.9.21"
           }
         }
       ],
@@ -42,11 +42,11 @@
         {
           "name": "webview_flutter_android_debug-1.0.aar",
           "url": "webview_flutter_android_debug-1.0.aar",
-          "size": 271634,
-          "sha512": "c1535f8a85f1be4b2f71962bea2da345852649665819a5ccf56c8b8b2040da083d2b29944d442d4b9e44b69bfdb0126bb2ea77db48cc0406f497d6c98f652e77",
-          "sha256": "0c3bbb895343896de17749f1c089c108afd99f1b875024d2d63698724aeb2dc9",
-          "sha1": "18f227dfdbae9234cb4075672afcc296926b5791",
-          "md5": "f2c62ecda8e1f93e9737ff8d9c8a63bd"
+          "size": 291355,
+          "sha512": "7756fea50c9ad621c3fdcab5ac9e7cfe3ee77b620e04569aa74102b3fd6379f817c5b0972639ed14062f4003b536c0df43970fa70d62c94bc8af1e06cbceef62",
+          "sha256": "058d1341974b2b4bf1293e96041d839b7c7bc74859e82af236fd9f57ee5f41ca",
+          "sha1": "d04c385e84a62291ac283617c3ad49f2a5e8116c",
+          "md5": "e2217a4be601243b266874b662c0be6b"
         }
       ]
     },
@@ -84,7 +84,7 @@
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
-            "requires": "2.1.0"
+            "requires": "1.9.21"
           }
         }
       ],
@@ -92,11 +92,11 @@
         {
           "name": "webview_flutter_android_debug-1.0.aar",
           "url": "webview_flutter_android_debug-1.0.aar",
-          "size": 271634,
-          "sha512": "c1535f8a85f1be4b2f71962bea2da345852649665819a5ccf56c8b8b2040da083d2b29944d442d4b9e44b69bfdb0126bb2ea77db48cc0406f497d6c98f652e77",
-          "sha256": "0c3bbb895343896de17749f1c089c108afd99f1b875024d2d63698724aeb2dc9",
-          "sha1": "18f227dfdbae9234cb4075672afcc296926b5791",
-          "md5": "f2c62ecda8e1f93e9737ff8d9c8a63bd"
+          "size": 291355,
+          "sha512": "7756fea50c9ad621c3fdcab5ac9e7cfe3ee77b620e04569aa74102b3fd6379f817c5b0972639ed14062f4003b536c0df43970fa70d62c94bc8af1e06cbceef62",
+          "sha256": "058d1341974b2b4bf1293e96041d839b7c7bc74859e82af236fd9f57ee5f41ca",
+          "sha1": "d04c385e84a62291ac283617c3ad49f2a5e8116c",
+          "md5": "e2217a4be601243b266874b662c0be6b"
         }
       ]
     },
@@ -132,11 +132,11 @@
         {
           "name": "webview_flutter_android_debug-1.0-javadoc.jar",
           "url": "webview_flutter_android_debug-1.0-javadoc.jar",
-          "size": 737776,
-          "sha512": "cea22f2beda5e56be8206769fe13cc5d8de29702558df8cfe8ff2031654312297e0e8c29a3d3b54e998a3ba567a80eb6e57efec9391171b0a5db424c852eb4ac",
-          "sha256": "741258620be60fc5900b73e8653a9e95f18f69a9e212a70348606cd74304fb7a",
-          "sha1": "50492b02b524367575221285884aa5628d03b275",
-          "md5": "f33fab57f126dd18f54a3e5321d6cf4e"
+          "size": 737785,
+          "sha512": "016e22cd2bcf40d3a8b68ec458d8270cb9786e661b4139b9270f29b95486c866904f9b6a629bb0aa3e2bb6ba4e5f57b41eba4dffe144451b028ddb889c6e84a4",
+          "sha256": "dedc392697bb7f15ce920d09a3d5e525e056652ee4e0a06e6e65f57bbfad13d8",
+          "sha1": "e4123d704fffa86b642c18f6387dae4ebf4ec0e9",
+          "md5": "7baa9170b000bdc7ff69fbc493a02362"
         }
       ]
     }
