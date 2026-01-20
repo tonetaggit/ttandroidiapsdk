@@ -139,11 +139,11 @@
         {
           "name": "image_picker_android_release-1.0-javadoc.jar",
           "url": "image_picker_android_release-1.0-javadoc.jar",
-          "size": 382966,
-          "sha512": "c26f088e6df3aee571f40912f526e82fa2e27a94145c78b913b6148bf8ede9f90f86a4079ca352d576641d7d011da9351d05255fe6fab457c312b03481b67fec",
-          "sha256": "ed39b4a04c072c9f5fd99c9d10540ce57d11a6c3aa2106127d477c70d373d38a",
-          "sha1": "87eef85f3ec16699b7a6ad57766a3b471b504f60",
-          "md5": "28041d1f44674f9ccf2c2a00e19e5490"
+          "size": 382980,
+          "sha512": "062e8e6b804eac91375b9c8bebc26f43da65e2dd8c3b958ba4630aa16b18e0785e90254a35f2cef0dfa7c7fd1db66eac358dd3c0d8bc0740dd330b431af50752",
+          "sha256": "271dd23bc6c2bfd22731c84ddfc03c7e82b66a73746b1dc911e690b2a14eb0f6",
+          "sha1": "9d63100672d47da96857569a2b88d31f8aeed46d",
+          "md5": "d3b484b71af088127fb249e4d807a045"
         }
       ]
     }
