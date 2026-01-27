@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.fluttercommunity.plus.share",
+    "module": "share_plus_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "share_plus_profile-1.0.aar",
+          "url": "share_plus_profile-1.0.aar",
+          "size": 21137,
+          "sha512": "86bdd8dad3565e82c62408354e571163f9bd99661f0e6a1ff008d75feaa6ff534e954737e7e68ab86e600b2a8a903b40928a5fe0156fc17814652bb4b71d61ba",
+          "sha256": "8c59b321910a0f17434428146af001c84915b9023eb0031aa765137c823ec403",
+          "sha1": "1be3cb5359398301b42539c0595cf50afaa2ec26",
+          "md5": "4b6fc48fcef2d351bf5f9387aaefc531"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "share_plus_profile-1.0.aar",
+          "url": "share_plus_profile-1.0.aar",
+          "size": 21137,
+          "sha512": "86bdd8dad3565e82c62408354e571163f9bd99661f0e6a1ff008d75feaa6ff534e954737e7e68ab86e600b2a8a903b40928a5fe0156fc17814652bb4b71d61ba",
+          "sha256": "8c59b321910a0f17434428146af001c84915b9023eb0031aa765137c823ec403",
+          "sha1": "1be3cb5359398301b42539c0595cf50afaa2ec26",
+          "md5": "4b6fc48fcef2d351bf5f9387aaefc531"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "share_plus_profile-1.0-sources.jar",
+          "url": "share_plus_profile-1.0-sources.jar",
+          "size": 7530,
+          "sha512": "8fd42cb0575b98870f490bead8dd67fa672dc8562fc8e375e3e959d6c3428303ddf5bea3a56ec2ca61137ef1688ce1daf9700a38f2883e9fc1533a4f9f0341f4",
+          "sha256": "4fc6ff44f1642ab025c792c24e412319c906950037bb2333fa3c9eaaa2214d90",
+          "sha1": "72c0dfc83614bcf0785cae4c0c82fc5590688e3f",
+          "md5": "8b03d5bdeab548ecd0a44f80b96e8538"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "share_plus_profile-1.0-javadoc.jar",
+          "url": "share_plus_profile-1.0-javadoc.jar",
+          "size": 283807,
+          "sha512": "d9c101f21d19802f3b5d4b041e8e36b40f72ae3ed890e01c85af9ad9659b1e0f9ec6f14e14d81590bacbec8072644c72239785f6f73f2abe3c34c078b1cfe155",
+          "sha256": "c53de0606e42f3564160edbd108ee7c96d6a05b0ef9477110cb866d0da69e7c1",
+          "sha1": "6864c12a18d763b20aaa31368bd64c2d75cca9aa",
+          "md5": "8563f971f2fcbec69fef13c347cd9935"
+        }
+      ]
+    }
+  ]
+}
