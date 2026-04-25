@@ -132,11 +132,11 @@
         {
           "name": "google_maps_flutter_android_release-1.0-javadoc.jar",
           "url": "google_maps_flutter_android_release-1.0-javadoc.jar",
-          "size": 674278,
-          "sha512": "f25ca00345a593494e733d01f642c50e1407c61075d1a25778c69610941506770514bd811e19c36fc49cc8ef5133e5ec8ac05bb4a44952f645b05eae18a6f345",
-          "sha256": "8e9b2308eee43d60b4a29a970fc8008570f36db35eea2d418192e8cee6957cea",
-          "sha1": "a2641d45358a4e7deed42e9ec90bd0321a1e509a",
-          "md5": "f944afe35e9ba621c62c54ddeb8c9f1d"
+          "size": 674264,
+          "sha512": "70ceea2528f36565eb62b848dc4f5c37a41c2897de8c39c60f1b9e9cd6db057f57833f6fd7c4a51c330f297152f762f3fdf1382edbc422c3da6ada1b4393d6ae",
+          "sha256": "34a39077ef76239a5411caf6ce5e6fd02419518852100771f4f5c90c07e0660c",
+          "sha1": "9ba2268b0710a650e9c4a6fc70a8c3b1065f674c",
+          "md5": "57a47163f9792d64691701782608d5a9"
         }
       ]
     }
